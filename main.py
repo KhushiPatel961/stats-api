@@ -40,7 +40,7 @@ def stats(values: str = Query(...)):
     nums = [int(x.strip()) for x in values.split(",")]
 
     return {
-        "email": "YOUR_EMAIL@example.com",
+        "email": "22f3001561@ds.study.iitm.ac.in",
         "count": len(nums),
         "sum": sum(nums),
         "min": min(nums),
